@@ -1,0 +1,46 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# WhatsApp session (whoever has these files controls the linked account)
+.wwebjs_auth/
+.wwebjs_cache/
+.wwebjs_*/
+whatsapp-session*/
+session/
+auth/
+
+# Local database (contains personal data)
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Dependencies, build output, logs
+node_modules/
+dist/
+coverage/
+logs/
+*.log
+
+# Internal AI/automation working files
+.autochain/
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+promt.md
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
